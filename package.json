@@ -1,0 +1,14 @@
+{
+  "name": "kairos-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KAIROS AI - assistente pessoal com chat, memória local e voz",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "express": "^4.21.2"
+  }
+}
