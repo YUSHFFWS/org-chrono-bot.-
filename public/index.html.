@@ -1,1 +1,65 @@
 
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="KAIROS AI - seu assistente inteligente">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+  <title>KAIROS AI</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">K</div>
+      <div class="brand-copy">
+        <strong>KAIROS <span>AI</span></strong>
+        <small>Seu assistente inteligente</small>
+      </div>
+      <button id="settingsBtn" class="icon-btn" aria-label="Configurações">⚙</button>
+    </header>
+
+    <main>
+      <section id="welcome" class="welcome">
+        <div class="orb">K</div>
+        <p class="eyebrow">INTELIGÊNCIA • CRIATIVIDADE • IDEIAS</p>
+        <h1>Olá! Eu sou a <span>KAIROS</span>.</h1>
+        <p class="welcome-text">O que vamos criar ou descobrir hoje?</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Me ajude a criar um jogo 3D.">🎮 Criar um jogo</button>
+          <button class="suggestion" data-prompt="Me explique um assunto de um jeito fácil.">💡 Aprender algo</button>
+          <button class="suggestion" data-prompt="Me ajude a escrever um código.">💻 Programar</button>
+        </div>
+      </section>
+
+      <section id="chat" class="chat" aria-live="polite"></section>
+    </main>
+
+    <div class="composer-wrap">
+      <div class="status-line"><span id="statusDot"></span><span id="statusText">Verificando conexão...</span></div>
+      <form id="composer" class="composer">
+        <button type="button" id="micBtn" class="icon-btn" aria-label="Falar">🎙</button>
+        <textarea id="messageInput" rows="1" maxlength="5000" placeholder="Converse com a KAIROS..." aria-label="Mensagem"></textarea>
+        <button type="submit" id="sendBtn" class="send-btn" aria-label="Enviar">➤</button>
+      </form>
+      <p class="disclaimer">A KAIROS pode cometer erros. Confira informações importantes.</p>
+    </div>
+  </div>
+
+  <dialog id="settingsDialog">
+    <form method="dialog">
+      <div class="dialog-head"><h2>Configurações</h2><button class="icon-btn" aria-label="Fechar">✕</button></div>
+      <label class="toggle-row"><span>Falar respostas em voz alta</span><input id="voiceToggle" type="checkbox"></label>
+      <label class="field-label" for="nickname">Como posso te chamar?</label>
+      <input id="nickname" class="text-field" maxlength="30" placeholder="Seu apelido (opcional)">
+      <p class="help">As conversas e preferências ficam salvas neste aparelho. A memória pode ser apagada a qualquer momento.</p>
+      <button type="button" id="clearMemory" class="danger-btn">Apagar histórico e memória local</button>
+      <button class="primary-btn">Concluir</button>
+    </form>
+  </dialog>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
